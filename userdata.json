@@ -10,5 +10,11 @@
         "key": "key67890",
         "expirydate": "15-06-2025",
         "Allowoffline": false
+    },
+    {
+        "device_id": "cffd70faf0aea409",
+        "key": "FORIX",
+        "expirydate": "15-06-2025",
+        "Allowoffline": false
     }
 ]
